@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Letter For Harini 💙</title>
+
+    <style>
+/* ==========================================
+   Happy Birthday Harini 💙
+   Main Stylesheet
+========================================== */
+
+:root{
+    --primary:#4da3ff;
+    --secondary:#7ec8ff;
+    --accent:#b8e1ff;
+    --dark:#06142b;
+    --dark2:#0d2345;
+    --white:#ffffff;
+    --glass:rgba(255,255,255,.12);
+    --shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background:linear-gradient(180deg,#031024,#072042,#0d3f7a);
+    color:white;
+    overflow-x:hidden;
+    min-height:100vh;
+    position:relative;
+}
+
+/* --------------------------
+   Background
+---------------------------*/
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top right,rgba(110,180,255,.18),transparent 40%),
+    radial-gradient(circle at bottom left,rgba(80,160,255,.15),transparent 35%);
+    z-index:-3;
+}
+
+/* Stars container */
+#stars{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:-2;
+}
+
+/* Moon */
+.moon{
+    position:absolute;
+    top:70px;
+    right:90px;
+
+    width:130px;
+    height:130px;
+
+    border-radius:50%;
+
+    background:#f8fbff;
+
+    box-shadow:
+        0 0 30px rgba(255,255,255,.6),
+        0 0 70px rgba(180,220,255,.6),
+        0 0 120px rgba(120,180,255,.4);
+}
+
+/* --------------------------
+ Navigation
+---------------------------*/
+
+nav{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 8%;
+}
+
+.logo{
+
+    font-size:30px;
+    font-weight:700;
+    color:var(--accent);
+
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+    font-weight:500;
+
+}
+
+nav a:hover{
+
+    color:var(--secondary);
+
+}
+
+/* --------------------------
+ Hero
+---------------------------*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.hero-content{
+
+    max-width:820px;
+
+    background:var(--glass);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:30px;
+
+    padding:60px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.hero h1{
+
+    font-size:64px;
+
+    color:var(--white);
+
+    margin-bottom:20px;
+
+}
+
+.hero h2{
+
+    color:var(--secondary);
+
+    font-weight:400;
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    opacity:.92;
+
+    margin-bottom:40px;
+
+}
+
+/* --------------------------
+ Typing Text
+---------------------------*/
+
+.typing{
+
+    color:#9bd3ff;
+
+    font-size:24px;
+
+    font-weight:600;
+
+    min-height:35px;
+
+    margin-bottom:30px;
+
+}
+
+/* --------------------------
+ Buttons
+---------------------------*/
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:16px 34px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+}
+
+.btn-primary{
+
+    background:linear-gradient(45deg,#2d8cff,#63c5ff);
+
+    color:white;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 30px rgba(70,170,255,.45);
+
+}
+
+.btn-outline{
+
+    border:2px solid #7dc9ff;
+
+    color:white;
+
+}
+
+.btn-outline:hover{
+
+    background:#7dc9ff;
+
+    color:#072042;
+
+}
+
+/* --------------------------
+ Floating Hearts
+---------------------------*/
+
+.heart{
+
+    position:fixed;
+
+    bottom:-40px;
+
+    color:#8fd3ff;
+
+    animation:floatHeart linear infinite;
+
+    opacity:.75;
+
+    z-index:-1;
+
+}
+
+/* --------------------------
+ Sections
+---------------------------*/
+
+section{
+
+    padding:100px 8%;
+
+}
+
+.glass{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(16px);
+
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:var(--shadow);
+
+}
+
+/* --------------------------
+ Wishes Section
+---------------------------*/
+
+.wishes{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    text-align:center;
+}
+
+.wish-card{
+    background:var(--glass);
+    border:1px solid rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    border-radius:25px;
+    padding:40px 30px;
+    box-shadow:var(--shadow);
+    max-width:280px;
+    transition:.35s;
+}
+
+.wish-card:hover{
+    transform:translateY(-8px);
+}
+
+.wish-card span{
+    font-size:42px;
+    display:block;
+    margin-bottom:15px;
+}
+
+.wish-card h2{
+    color:var(--secondary);
+    margin-bottom:12px;
+    font-size:24px;
+}
+
+.wish-card p{
+    line-height:1.7;
+    opacity:.9;
+}
+
+/* --------------------------
+ Countdown Section
+---------------------------*/
+
+.countdown-section{
+    text-align:center;
+}
+
+.countdown-section h2{
+    color:var(--accent);
+    font-size:32px;
+    margin-bottom:40px;
+}
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    background:var(--glass);
+    border:1px solid rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    border-radius:18px;
+    padding:25px 22px;
+    min-width:100px;
+    box-shadow:var(--shadow);
+}
+
+.time-box span{
+    display:block;
+    font-size:40px;
+    font-weight:700;
+    color:var(--white);
+}
+
+.time-box small{
+    color:var(--secondary);
+    letter-spacing:1px;
+}
+
+/* --------------------------
+ Footer
+---------------------------*/
+
+footer{
+
+    text-align:center;
+
+    padding:35px;
+
+    color:#cce8ff;
+
+    font-size:15px;
+
+}
+
+/* --------------------------
+ Scrollbar
+---------------------------*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#3b8cff;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#021120;
+
+}
+
+/* --------------------------
+ Animations
+---------------------------*/
+
+@keyframes floatHeart{
+
+    from{
+        transform:translateY(0) scale(.8);
+        opacity:0;
+    }
+
+    20%{
+        opacity:.8;
+    }
+
+    to{
+        transform:translateY(-120vh) scale(1.4);
+        opacity:0;
+    }
+
+}
+
+@keyframes glow{
+
+    from{
+        box-shadow:0 0 25px rgba(100,180,255,.5);
+    }
+
+    to{
+        box-shadow:0 0 60px rgba(180,220,255,.9);
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Utility */
+
+.fade-up{
+    animation:fadeUp 1s ease forwards;
+}
+
+.text-center{
+    text-align:center;
+}
+</style>
+    <style>
+/* ==========================================
+   Happy Birthday Harini 💙
+   animations.css
+========================================== */
+
+/* ===========================
+   Fade Animations
+=========================== */
+
+.fade-in{
+    animation:fadeIn 1.2s ease forwards;
+}
+
+.fade-up{
+    animation:fadeUp 1s ease forwards;
+}
+
+.fade-down{
+    animation:fadeDown 1s ease forwards;
+}
+
+.zoom-in{
+    animation:zoomIn 1s ease forwards;
+}
+
+.slide-left{
+    animation:slideLeft 1s ease forwards;
+}
+
+.slide-right{
+    animation:slideRight 1s ease forwards;
+}
+
+/* ===========================
+   Hero Glow
+=========================== */
+
+.glow{
+    animation:heroGlow 3s ease-in-out infinite alternate;
+}
+
+/* ===========================
+   Floating Animation
+=========================== */
+
+.float{
+    animation:float 5s ease-in-out infinite;
+}
+
+.float-slow{
+    animation:floatSlow 9s ease-in-out infinite;
+}
+
+/* ===========================
+   Twinkling Stars
+=========================== */
+
+.star{
+    position:absolute;
+    background:white;
+    border-radius:50%;
+    animation:twinkle infinite;
+}
+
+.star.small{
+    width:2px;
+    height:2px;
+}
+
+.star.medium{
+    width:4px;
+    height:4px;
+}
+
+.star.large{
+    width:6px;
+    height:6px;
+}
+
+.star.blue{
+    background:#8fd4ff;
+}
+
+/* ===========================
+   Shooting Stars
+=========================== */
+
+.shooting-star{
+
+    position:absolute;
+
+    width:150px;
+
+    height:2px;
+
+    background:linear-gradient(to right,
+    white,
+    rgba(255,255,255,0));
+
+    transform:rotate(-35deg);
+
+    animation:shoot 6s linear infinite;
+
+    opacity:0;
+
+}
+
+/* ===========================
+   Floating Hearts
+=========================== */
+
+.heart{
+
+    position:absolute;
+
+    font-size:20px;
+
+    color:#8fd4ff;
+
+    animation:heartFloat linear infinite;
+
+    opacity:.8;
+
+}
+
+/* ===========================
+   Balloons
+=========================== */
+
+.balloon{
+
+    position:absolute;
+
+    bottom:-200px;
+
+    animation:balloonUp linear infinite;
+
+}
+
+.balloon img{
+
+    width:70px;
+
+}
+
+/* ===========================
+   Confetti
+=========================== */
+
+.confetti{
+
+    position:fixed;
+
+    width:10px;
+
+    height:10px;
+
+    animation:confettiFall linear forwards;
+
+}
+
+/* ===========================
+   Sparkles
+=========================== */
+
+.sparkle{
+
+    position:absolute;
+
+    width:4px;
+
+    height:4px;
+
+    background:white;
+
+    border-radius:50%;
+
+    animation:sparkle 1.5s infinite;
+
+}
+
+/* ===========================
+   Moon Glow
+=========================== */
+
+.moon{
+
+    animation:moonGlow 4s ease-in-out infinite alternate;
+
+}
+
+/* ===========================
+   Fireworks
+=========================== */
+
+.firework{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    animation:explode 1.4s ease-out forwards;
+
+}
+
+/* ===========================
+   KEYFRAMES
+=========================== */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+}
+
+to{
+opacity:1;
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes fadeDown{
+
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes zoomIn{
+
+from{
+opacity:0;
+transform:scale(.7);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+@keyframes slideLeft{
+
+from{
+opacity:0;
+transform:translateX(-80px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+@keyframes slideRight{
+
+from{
+opacity:0;
+transform:translateX(80px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+@keyframes heroGlow{
+
+0%{
+
+box-shadow:
+0 0 25px rgba(90,170,255,.3);
+
+}
+
+100%{
+
+box-shadow:
+0 0 80px rgba(140,220,255,.8);
+
+}
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+@keyframes floatSlow{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-35px);
+
+}
+
+}
+
+@keyframes twinkle{
+
+0%{
+
+opacity:.2;
+transform:scale(.8);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(1.4);
+
+}
+
+100%{
+
+opacity:.2;
+transform:scale(.8);
+
+}
+
+}
+
+@keyframes shoot{
+
+0%{
+
+transform:
+translate(-250px,-150px)
+rotate(-35deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translate(1400px,700px)
+rotate(-35deg);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:
+translateY(0)
+scale(.8);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(-120vh)
+scale(1.5);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes balloonUp{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-130vh);
+
+}
+
+}
+
+@keyframes confettiFall{
+
+0%{
+
+transform:
+translateY(-100px)
+rotate(0deg);
+
+}
+
+100%{
+
+transform:
+translateY(120vh)
+rotate(900deg);
+
+}
+
+}
+
+@keyframes sparkle{
+
+0%{
+
+opacity:.2;
+transform:scale(.5);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(1.8);
+
+}
+
+100%{
+
+opacity:.2;
+transform:scale(.5);
+
+}
+
+}
+
+@keyframes moonGlow{
+
+0%{
+
+filter:brightness(100%);
+
+}
+
+100%{
+
+filter:brightness(140%);
+
+}
+
+}
+
+@keyframes explode{
+
+0%{
+
+transform:scale(.2);
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(12);
+opacity:0;
+
+}
+
+}
+</style>
+
+    <style>
+
+        body{
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+            overflow:hidden;
+
+        }
+
+        #stars{
+            position:fixed;
+            inset:0;
+            z-index:-2;
+        }
+
+        .letter-container{
+
+            text-align:center;
+
+        }
+
+        .envelope{
+
+            width:300px;
+            height:190px;
+
+            margin:auto;
+
+            position:relative;
+
+            cursor:pointer;
+
+            transition:.5s;
+
+        }
+
+        .envelope:hover{
+
+            transform:scale(1.05);
+
+        }
+
+        .base{
+
+            position:absolute;
+
+            width:100%;
+            height:100%;
+
+            background:#4da3ff;
+
+            border-radius:12px;
+
+            box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+        }
+
+        .flap{
+
+            position:absolute;
+
+            width:100%;
+            height:100%;
+
+            background:#7ec8ff;
+
+            clip-path:polygon(0 0,100% 0,50% 55%);
+
+            transform-origin:top;
+
+            transition:1s;
+
+        }
+
+        .letter{
+
+            position:absolute;
+
+            left:50%;
+
+            top:18px;
+
+            transform:translateX(-50%);
+
+            width:90%;
+
+            height:260px;
+
+            background:white;
+
+            color:#072042;
+
+            border-radius:10px;
+
+            padding:25px;
+
+            overflow:auto;
+
+            transition:1s;
+
+            transform:
+            translateX(-50%)
+            translateY(130px);
+
+            opacity:0;
+
+        }
+
+        .open .flap{
+
+            transform:rotateX(180deg);
+
+        }
+
+        .open .letter{
+
+            transform:
+            translateX(-50%)
+            translateY(-130px);
+
+            opacity:1;
+
+        }
+
+        .letter h2{
+
+            color:#0d63c7;
+            margin-bottom:15px;
+
+        }
+
+        .letter p{
+
+            line-height:1.8;
+
+            text-align:left;
+
+        }
+
+        .next-btn{
+
+            margin-top:200px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<div class="moon"></div>
+
+<div class="letter-container">
+
+<h1 class="fade-down">
+
+💌 A Letter For Harini 💙
+
+</h1>
+
+<br><br>
+
+<div
+class="envelope"
+id="envelope">
+
+<div class="base"></div>
+
+<div class="flap"></div>
+
+<div class="letter">
+
+<h2>
+
+Happy Birthday Harini 💙
+
+</h2>
+
+<p>
+
+Dear Harini,
+
+<br><br>
+
+Today is your special day, and I hope it is filled with endless happiness, beautiful smiles, and unforgettable moments.
+
+You deserve every good thing life has to offer because you bring kindness, warmth, and light wherever you go.
+
+May every dream you have find its way to reality, and may this new year of your life be filled with love, success, laughter, and countless blessings.
+
+Always keep smiling, keep believing in yourself, and never stop shining.
+
+Thank you for being such a wonderful person.
+
+Happy Birthday once again, Harini.
+
+💙
+
+</p>
+
+</div>
+
+</div>
+
+<a href="celebration.html"
+class="btn btn-primary next-btn">
+
+Continue Celebration 🎆
+
+</a>
+
+</div>
+
+<script>
+/* ==========================================
+   Happy Birthday Harini 💙
+   main.js
+========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    createStars(250);
+    createHearts();
+    createBalloons();
+    startTyping();
+    createShootingStars();
+    startCountdown();
+
+});
+
+/* ===========================
+   Typing Animation
+=========================== */
+
+const message =
+"Every star shines a little brighter because today is all about you, Harini 💙";
+
+let index = 0;
+
+function startTyping(){
+
+    const typing = document.getElementById("typing");
+
+    if(!typing) return;
+
+    typing.innerHTML="";
+
+    const timer=setInterval(()=>{
+
+        typing.innerHTML += message.charAt(index);
+
+        index++;
+
+        if(index>=message.length){
+
+            clearInterval(timer);
+
+        }
+
+    },60);
+
+}
+
+/* ===========================
+   Stars
+=========================== */
+
+function createStars(count){
+
+    const container=document.getElementById("stars");
+
+    if(!container) return;
+
+    for(let i=0;i<count;i++){
+
+        const star=document.createElement("div");
+
+        star.classList.add("star");
+
+        const size=Math.random();
+
+        if(size<0.5)
+            star.classList.add("small");
+        else if(size<0.85)
+            star.classList.add("medium");
+        else
+            star.classList.add("large");
+
+        if(Math.random()>0.6)
+            star.classList.add("blue");
+
+        star.style.left=Math.random()*100+"vw";
+        star.style.top=Math.random()*100+"vh";
+
+        star.style.animationDuration=
+            (2+Math.random()*5)+"s";
+
+        container.appendChild(star);
+
+    }
+
+}
+
+/* ===========================
+   Hearts
+=========================== */
+
+function createHearts(){
+
+    setInterval(()=>{
+
+        const heart=document.createElement("div");
+
+        heart.className="heart";
+
+        heart.innerHTML="💙";
+
+        heart.style.left=Math.random()*100+"vw";
+
+        heart.style.fontSize=
+        (18+Math.random()*18)+"px";
+
+        heart.style.animationDuration=
+        (8+Math.random()*6)+"s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+
+            heart.remove();
+
+        },15000);
+
+    },800);
+
+}
+
+/* ===========================
+   Balloons
+=========================== */
+
+function createBalloons(){
+
+    const emojis=["🎈","💙","✨","🎂"];
+
+    setInterval(()=>{
+
+        const balloon=document.createElement("div");
+
+        balloon.className="balloon";
+
+        balloon.innerHTML=
+        emojis[Math.floor(Math.random()*emojis.length)];
+
+        balloon.style.left=
+        Math.random()*100+"vw";
+
+        balloon.style.fontSize=
+        (35+Math.random()*20)+"px";
+
+        balloon.style.animationDuration=
+        (12+Math.random()*8)+"s";
+
+        document.body.appendChild(balloon);
+
+        setTimeout(()=>{
+
+            balloon.remove();
+
+        },22000);
+
+    },1800);
+
+}
+
+/* ===========================
+   Shooting Stars
+=========================== */
+
+function createShootingStars(){
+
+    setInterval(()=>{
+
+        const star=document.createElement("div");
+
+        star.className="shooting-star";
+
+        star.style.left="-200px";
+
+        star.style.top=
+        Math.random()*40+"vh";
+
+        document.body.appendChild(star);
+
+        setTimeout(()=>{
+
+            star.remove();
+
+        },7000);
+
+    },4500);
+
+}
+
+/* ===========================
+   Countdown To Midnight
+=========================== */
+
+function startCountdown(){
+
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+
+    if(!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+    // Counts down to the next midnight (tomorrow = "the big day")
+    function getTarget(){
+        const target = new Date();
+        target.setHours(24,0,0,0);
+        return target;
+    }
+
+    let target = getTarget();
+
+    function pad(n){
+        return String(n).padStart(2,"0");
+    }
+
+    function tick(){
+
+        const now = new Date();
+        let diff = target - now;
+
+        if(diff <= 0){
+            target = getTarget();
+            diff = target - now;
+        }
+
+        const d = Math.floor(diff/(1000*60*60*24));
+        const h = Math.floor((diff/(1000*60*60))%24);
+        const m = Math.floor((diff/(1000*60))%60);
+        const s = Math.floor((diff/1000)%60);
+
+        daysEl.textContent = pad(d);
+        hoursEl.textContent = pad(h);
+        minutesEl.textContent = pad(m);
+        secondsEl.textContent = pad(s);
+
+    }
+
+    tick();
+    setInterval(tick,1000);
+
+}
+
+/* ===========================
+   Button Hover Glow
+=========================== */
+
+document.addEventListener("mouseover",(e)=>{
+
+    if(e.target.classList.contains("btn")){
+
+        e.target.style.transform="scale(1.05)";
+
+    }
+
+});
+
+document.addEventListener("mouseout",(e)=>{
+
+    if(e.target.classList.contains("btn")){
+
+        e.target.style.transform="scale(1)";
+
+    }
+
+});
+
+/* ===========================
+   Scroll Reveal
+=========================== */
+
+const observer=new IntersectionObserver((entries)=>{
+
+    entries.forEach(entry=>{
+
+        if(entry.isIntersecting){
+
+            entry.target.classList.add("fade-up");
+
+        }
+
+    });
+
+});
+
+document.querySelectorAll("section,.glass,.hero-content")
+.forEach(el=>observer.observe(el));
+
+/* ===========================
+   Smooth Button Click Effect
+=========================== */
+
+document.querySelectorAll(".btn").forEach(btn=>{
+
+    btn.addEventListener("click",()=>{
+
+        btn.animate([
+            {transform:"scale(1)"},
+            {transform:"scale(.95)"},
+            {transform:"scale(1)"}
+        ],{
+            duration:250
+        });
+
+    });
+
+});
+</script>
+
+<script>
+
+const envelope=document.getElementById("envelope");
+
+envelope.onclick=()=>{
+
+envelope.classList.toggle("open");
+
+};
+
+</script>
+
+</body>
+
+</html>
